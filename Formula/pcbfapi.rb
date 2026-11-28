@@ -5,11 +5,11 @@ class Pcbfapi < Formula
   if OS.mac?
     if Hardware::CPU.arm?
       url "https://github.com/David207025/PCB-Forge/releases/download/v0.3.0/pcbfapi-aarch64-apple-darwin.tar.xz"
-      sha256 "30dfcc6ecfec50f1690833e53a84db623412831dc3c82792cd78b11a8f33965f"
+      sha256 "712b55a90296ccf50191a063121e6321b93e8460eb83dd5f68e3b1cdf91fba19"
     end
     if Hardware::CPU.intel?
       url "https://github.com/David207025/PCB-Forge/releases/download/v0.3.0/pcbfapi-x86_64-apple-darwin.tar.xz"
-      sha256 "cda1f2aa322c90fc59216ac17803fe66216ac5ba40079ee6caf0ec6a43d3a7be"
+      sha256 "4a7521a8b9d138b7ebc567039fedcf08ecc5351e76cb55cb008e9ea75fa05a40"
     end
   end
 
