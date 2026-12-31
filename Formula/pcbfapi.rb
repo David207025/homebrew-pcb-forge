@@ -1,15 +1,15 @@
 class Pcbfapi < Formula
   desc "Background API service for PCB Forge KiCad integration"
   homepage "https://github.com/David207025/PCB-Forge.git"
-  version "0.4.1"
+  version "0.4.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/David207025/PCB-Forge/releases/download/v0.4.1/pcbfapi-aarch64-apple-darwin.tar.xz"
-      sha256 "a99819bf057017b3622b2b7de6c2b862c18b3d0caee3c7bea6247f2db3053a80"
+      url "https://github.com/David207025/PCB-Forge/releases/download/v0.4.2/pcbfapi-aarch64-apple-darwin.tar.xz"
+      sha256 "286636c35e9a3ffd26b1812a53fc2569535aee813f31f2526aa4b83942cb2cea"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/David207025/PCB-Forge/releases/download/v0.4.1/pcbfapi-x86_64-apple-darwin.tar.xz"
-      sha256 "190365f7b11521952bf69ce82256d428a86dbd44cfdf10ff76a605f3d9418f88"
+      url "https://github.com/David207025/PCB-Forge/releases/download/v0.4.2/pcbfapi-x86_64-apple-darwin.tar.xz"
+      sha256 "53205119dba399c55ddac17b9447ebe9847490803954af4fe4cdd62facd3846f"
     end
   end
 
